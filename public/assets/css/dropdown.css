@@ -1,0 +1,32 @@
+.drop-down {
+  display: block;
+  background-color: var(--white);
+  width: 200px;
+  height: auto;
+  position: absolute;
+  top: 40px;
+  border-radius: var(--radius);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2), 0 6px 12px rgba(0, 0, 0, 0.1);
+  margin-top: 1px;
+  padding-top: 10px;
+  display: none;
+}
+.drop-down.visible {
+  display: block;
+}
+.dropdown-btn {
+  margin: 0 10px;
+  width: calc(100% - 20px);
+}
+.drop-down-items {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  margin-top: 10px;
+  cursor: pointer;
+  padding: 10px;
+}
+.drop-down-items:hover {
+  background-color: var(--gray-300);
+}

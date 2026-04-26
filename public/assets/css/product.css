@@ -1,0 +1,139 @@
+.product-container {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  height: auto;
+  gap: 15px;
+  margin-top: 20px;
+}
+.product-section,
+.product-aside {
+  border-radius: var(--radius);
+}
+.product-section {
+  display: flex;
+  flex-direction: column;
+  height: inherit;
+  gap: 10px;
+}
+.product-aside {
+  background-color: var(--gray-200);
+}
+.product-section-image {
+  height: auto;
+  flex: 1;
+}
+.product-section-upside {
+  flex: 1;
+  height: auto;
+  background-color: white;
+  border-radius: var(--radius);
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+.product-section-downside {
+  flex: 1;
+  height: auto;
+  background-color: white;
+  border-radius: var(--radius);
+  padding: 20px;
+}
+.product-section-details {
+  flex: 2;
+  padding: 10px;
+}
+.product-section-details-tags {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.product-section-details-tags > p {
+  background-color: var(--primary);
+  padding: 10px;
+  border-radius: var(--radius);
+  color: white;
+}
+.product-section-flash-sales {
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid red;
+}
+.product-section-flash-sales > .header {
+  background-color: red;
+  padding: 10px;
+  color: white;
+}
+.product-section-flash-sales > .body {
+  padding: 10px;
+}
+
+.product-flash-sales-items-left {
+  margin: 10px 0px;
+  background-color: var(--gray-400);
+  height: 0.5rem;
+  width: auto;
+  border-radius: 10px;
+}
+.product-flash-sales-items-left > div {
+  height: inherit;
+  border-radius: inherit;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  width: 50%;
+  background-color: rgb(194, 11, 11);
+}
+.add_to_cart_btn {
+  width: 100%;
+  margin-top: 10px;
+}
+.product-section-downside-title,
+.product-section-downside-review-title {
+  font-size: 20px;
+  font-weight: 100;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--gray-400);
+  margin-bottom: 10px;
+}
+.product-section-downside-description {
+  margin-bottom: 20px;
+}
+.product-section-downside-description:last-of-type {
+  margin-bottom: 30px;
+}
+.product-section-downside-review-main {
+  margin-top: 10px;
+  display: flex;
+  gap: 30px;
+}
+.product-section-downside-review-ratings {
+  flex: 1;
+}
+.product-section-downside-review-comments {
+  flex: 3.5;
+}
+.product-section-downside-review-ratings div {
+  background-color: var(--gray-200);
+  border-radius: 4px;
+  padding: 30px;
+  text-align: center;
+}
+.product-section-downside-review-comments div {
+  font-size: 25px;
+}
+.product-section-downside-review-comments div > p,
+.product-section-downside-review-comments div > h6 {
+  margin-bottom: 10px;
+}
+
+.rating-star-comments > svg,
+.rating-star-reviews > svg {
+  fill: var(--primary);
+  width: 20px;
+  height: 20px;
+}
+.rating-star-reviews > svg:last-child {
+  fill: var(--gray-600);
+  width: 20px;
+  height: 20px;
+}

@@ -1,0 +1,94 @@
+.flash-sales-container {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  margin-top: 30px;
+}
+.flash-sales-header {
+  background-color: red;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  font-weight: normal;
+  border-top-right-radius: var(--radius);
+  border-top-left-radius: var(--radius);
+}
+.flash-sales-header > p {
+  font-size: 20px;
+  color: white;
+}
+#flash-sales-countdown {
+  font-weight: bold;
+}
+.flash-sales-slides {
+  background-color: white;
+  height: auto;
+  display: flex;
+  gap: 7px;
+}
+.flash-sales-image {
+  height: 200px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.flash-sales-description {
+  background-color: #fff;
+}
+.flash-sale-card {
+  flex: 0 0 180px;
+  transition: transform 0.1s ease-in-out;
+  padding: 3px;
+}
+.flash-sales-slider {
+  background-color: white;
+  overflow: scroll;
+}
+.flash-sales-slider-container {
+  background-color: white;
+  padding: 7px 7px;
+  border-bottom-right-radius: var(--radius);
+  border-bottom-left-radius: var(--radius);
+}
+.flash-sales-description p:first-child {
+  width: 180px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.flash-sales-items-left-progress {
+  margin: 10px 0px;
+  background-color: var(--gray-400);
+  height: 0.5rem;
+  width: 180px;
+  border-radius: 10px;
+}
+.flash-sales-items-left-progress > div {
+  height: inherit;
+  border-radius: inherit;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  width: 50%;
+  background-color: var(--primary);
+}
+.flash-sales-title {
+  margin: 5px 0px;
+  font-size: 1rem;
+  font-weight: 100;
+}
+.flash-sale-card:hover {
+  cursor: pointer;
+  transform: scale(1.01);
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.232);
+  border-radius: var(--radius);
+}
+.flash-sales-image > div {
+  background-color: rgba(238, 243, 252, 0.953);
+  display: inline-flex;
+  float: right;
+  margin: 10px;
+  padding: 7px;
+  border-radius: var(--radius);
+  color: var(--primary);
+}

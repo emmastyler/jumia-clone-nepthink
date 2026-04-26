@@ -1,0 +1,39 @@
+.sell-jumia {
+  background-color: rgb(233, 233, 233);
+  height: 30px;
+}
+.icon-bg {
+  border-radius: 50%;
+  padding: 2px;
+}
+.sell-jumia-left {
+  display: flex;
+  gap: 2px;
+  align-items: center;
+  cursor: pointer;
+}
+
+.sell-jumia-left.hover-effect-delivery:hover .icon-bg {
+  background: var(--primary);
+}
+
+.sell-jumia-left.hover-effect-delivery:hover p {
+  color: var(--primary);
+}
+.sell-jumia-left-icon {
+  position: relative;
+}
+.sell-jumia-left-icon-star {
+  position: absolute;
+  top: 0px;
+  left: 10px;
+}
+.sell-jumia-left.hover-effect-pay:hover p {
+  color: orange;
+}
+.sell-jumia-left.hover-effect-pay:hover .sell-jumia-left-icon > svg {
+  fill: orange !important;
+}
+.sell-jumia-left.hover-effect-pay:hover .icon-bg {
+  background-color: var(--primary);
+}

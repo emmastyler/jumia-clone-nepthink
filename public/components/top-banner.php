@@ -1,0 +1,1 @@
+<img src="assets/images/top-banner.jpg" alt="Top banner" class="img_banner"/>

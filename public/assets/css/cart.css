@@ -1,0 +1,29 @@
+.cart-container {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  height: 100vh;
+  gap: 15px;
+  margin-top: 20px;
+}
+.cart-section,
+.cart-aside {
+  border-radius: var(--radius);
+}
+.cart-section {
+  display: flex;
+  flex-direction: column;
+  height: inherit;
+  gap: 10px;
+  background-color: red;
+  padding: 20px;
+}
+.cart-aside {
+  background-color: var(--gray-200);
+}
+.cart-section-info-title {
+  font-size: 20px;
+  font-weight: 100;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--gray-400);
+  margin-bottom: 10px;
+}
